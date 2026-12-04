@@ -23,8 +23,6 @@ We design, build and run our own AI products alongside custom systems for custom
 | **[Sanya](https://awareai.io/products/sanya)** | Turns contracts into structured, searchable data so teams can find the information they need and track what they have agreed to. |
 | **[Source](https://awareai.io/products/source)** | Reads your codebase and maintains a living repository catalogue and documentation as the code changes. |
 
-**[Quanta](https://awareai.io/products/quanta)** is part of Flow: estimation and quoting based on your requirements and rate card.
-
 ## How we build
 
 Our systems combine retrieval over your data with agents that can act through connected tools. Proven on AWS with Claude, and designed for the cloud and models you choose.
