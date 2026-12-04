@@ -10,13 +10,6 @@ We connect your people, systems and knowledge so your teams can find answers, ma
 
 </div>
 
-<table>
-<tr>
-<td align="center" width="33%"><a href="https://aws.amazon.com/marketplace/seller-profile?id=seller-77lloas5bvvaa"><img src="./assets/branding/aws-advanced-tier.png" alt="AWS Advanced Tier Services Partner badge" width="104"></a><br><sub>AWS Advanced Tier<br>Services Partner</sub></td>
-<td align="center" width="33%"><img src="./assets/branding/claude-certified-partner.svg" alt="Claude Partner Network Certified Services Partner badge" width="104"><br><sub>Claude Partner Network<br>Certified Services Partner</sub></td>
-<td align="center" width="33%"><a href="https://clickhouse.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/clickhouse-dark.svg"><img src="./assets/branding/clickhouse-light.svg" alt="ClickHouse" width="150"></picture></a><br><sub>Technology we build with</sub></td>
-</tr>
-</table>
 
 ## What we build
 
@@ -71,7 +64,13 @@ Our [services](https://awareai.io/services) cover the full journey:
 
 We work with enterprises across ASEAN from Singapore, Bangkok and Chiang Mai. AwareAI is part of the Aware Group, with over 20 years of experience, 300+ clients and 1,500 team members across the group.
 
-**AWS Advanced Tier Services Partner · Claude Partner Network member**
+<table align="center">
+<tr>
+<td align="center" width="33%"><a href="https://aws.amazon.com/marketplace/seller-profile?id=seller-77lloas5bvvaa"><img src="./assets/branding/aws-advanced-tier.png" alt="AWS Advanced Tier Services Partner badge" width="72"></a><br><sub>AWS Advanced Tier<br>Services Partner</sub></td>
+<td align="center" width="33%"><img src="./assets/branding/claude-certified-partner.svg" alt="Claude Partner Network Certified Services Partner badge" width="72"><br><sub>Claude Partner Network<br>Certified Services Partner</sub></td>
+<td align="center" width="33%"><a href="https://clickhouse.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/clickhouse-dark.svg"><img src="./assets/branding/clickhouse-light.svg" alt="ClickHouse" width="112"></picture></a><br><sub>Technology we build with</sub></td>
+</tr>
+</table>
 
 Explore our [Labs](https://awareai.io/labs) for experiments and tools, or read our [engineering and business articles](https://awareai.io/blog).
 
