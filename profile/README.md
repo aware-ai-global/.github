@@ -22,14 +22,29 @@ We connect your people, systems and knowledge so your teams can find answers, ma
 
 We design, build and run our own AI products alongside custom systems for customers. Our products put that engineering into everyday business workflows.
 
-| Product | What it does |
-| --- | --- |
-| <a href="https://awareai.io/products/one"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/one-dark.svg"><img src="./assets/branding/one-light.svg" alt="One" height="32"></picture></a> | Brings supported AI models, applications and coding assistants behind one managed entry point, with model access, budgets, usage tracking and data controls. Available as a managed service or installed in your environment. |
-| <a href="https://awareai.io/products/cascade"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/cascade-dark.svg"><img src="./assets/branding/cascade-light.svg" alt="Cascade" height="32"></picture></a> | Creates personalised customer videos from your business data, combining reusable branded scenes with individual visuals and narration. Checks each video and delivers it through your existing channels. |
-| <a href="https://awareai.io/products/flow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/flow-dark.svg"><img src="./assets/branding/flow-light.svg" alt="Flow" height="32"></picture></a> | Connects recruiting, onboarding, skills, time, quoting and contracts in one configurable platform for your people and their work. |
-| <a href="https://awareai.io/products/signal"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/signal-dark.svg"><img src="./assets/branding/signal-light.svg" alt="Signal" height="32"></picture></a> | Uses a team of AI agents to continuously discover, assess, plan and advise across your cloud estate. |
-| <a href="https://awareai.io/products/sanya"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/sanya-dark.svg"><img src="./assets/branding/sanya-light.svg" alt="Sanya" height="32"></picture></a> | Turns contracts into structured, searchable data so teams can find the information they need and track what they have agreed to. |
-| <a href="https://awareai.io/products/source"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/source-dark.svg"><img src="./assets/branding/source-light.svg" alt="Source" height="32"></picture></a> | Reads your codebase and maintains a living repository catalogue and documentation as the code changes. |
+<a href="https://awareai.io/products/one"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/one-dark.svg"><img src="./assets/branding/one-light.svg" alt="One" height="32"></picture></a>
+
+Brings supported AI models, applications and coding assistants behind one managed entry point, with model access, budgets, usage tracking and data controls. Available as a managed service or installed in your environment.
+
+<a href="https://awareai.io/products/cascade"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/cascade-dark.svg"><img src="./assets/branding/cascade-light.svg" alt="Cascade" height="32"></picture></a>
+
+Creates personalised customer videos from your business data, combining reusable branded scenes with individual visuals and narration. Checks each video and delivers it through your existing channels.
+
+<a href="https://awareai.io/products/flow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/flow-dark.svg"><img src="./assets/branding/flow-light.svg" alt="Flow" height="32"></picture></a>
+
+Connects recruiting, onboarding, skills, time, quoting and contracts in one configurable platform for your people and their work.
+
+<a href="https://awareai.io/products/signal"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/signal-dark.svg"><img src="./assets/branding/signal-light.svg" alt="Signal" height="32"></picture></a>
+
+Uses a team of AI agents to continuously discover, assess, plan and advise across your cloud estate.
+
+<a href="https://awareai.io/products/sanya"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/sanya-dark.svg"><img src="./assets/branding/sanya-light.svg" alt="Sanya" height="32"></picture></a>
+
+Turns contracts into structured, searchable data so teams can find the information they need and track what they have agreed to.
+
+<a href="https://awareai.io/products/source"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/branding/source-dark.svg"><img src="./assets/branding/source-light.svg" alt="Source" height="32"></picture></a>
+
+Reads your codebase and maintains a living repository catalogue and documentation as the code changes.
 
 ## How we build
 
