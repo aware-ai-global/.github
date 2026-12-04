@@ -1,0 +1,9 @@
+{
+  "products": "AwareAI website repository client/public/logos; light variants use existing #0A1628. Cascade lettering outlined using Plus Jakarta Sans 800 from Google Fonts.",
+  "aws": "AwareAI website client/public/aws-advanced-tier-badge-dark.png",
+  "claude": "AwareAI website client/public/claude-certified-partner-badge.svg",
+  "clickhouse": [
+    "https://clickhouse.design/images/brand/logos/full-logo-black.svg",
+    "https://clickhouse.design/images/brand/logos/full-logo-white.svg"
+  ]
+}

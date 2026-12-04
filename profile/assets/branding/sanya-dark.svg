@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 52" width="200" height="52">
+  <g transform="translate(2, 3)">
+    <path fill="#C4261F" fill-rule="evenodd" d="M9 3 H32 L41 12 V47 H9 Z M15 21 H35 V24 H15 Z M15 28 H35 V31 H15 Z M15 35 H29 V38 H15 Z"/>
+  </g>
+  <text x="60" y="38" font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+        font-size="38" font-weight="800" letter-spacing="-1.8" fill="#EEF2FF">Sanya</text>
+</svg>

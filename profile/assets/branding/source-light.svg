@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 52" width="210" height="52">
+  <g transform="translate(2, 3)">
+    <line x1="13" y1="12" x2="13" y2="40" stroke="#C4261F" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M13 26 C13 18 38 25 38 15" fill="none" stroke="#C4261F" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="13" cy="11" r="6" fill="#C4261F"/>
+    <circle cx="13" cy="41" r="6" fill="#C4261F"/>
+    <circle cx="38" cy="12" r="6" fill="#C4261F"/>
+  </g>
+  <text x="60" y="38" font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+        font-size="38" font-weight="800" letter-spacing="-1.8" fill="#0A1628">Source</text>
+</svg>
